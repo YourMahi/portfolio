@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d1b2a;
+    color: #eaf2ff;
+}
+
+.custom-nav {
+    background: rgba(13, 27, 42, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #d7e3f1 !important;
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #ff6b4a !important;
+}
+
+.hero {
+    background:
+        radial-gradient(circle at 75% 30%, rgba(255, 107, 74, .25), transparent 28%),
+        linear-gradient(135deg, #0b1623, #102437);
+    overflow: hidden;
+}
+
+.small-title {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.small-title span,
+.stat span {
+    color: #ff6b4a;
+}
+
+.hero h2 {
+    color: #b8c7d9;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.main-btn {
+    background: #ff6b4a;
+    color: #fff;
+    border: 2px solid #ff6b4a;
+    padding: 12px 26px;
+    font-weight: 700;
+    border-radius: 2px;
+}
+
+.main-btn:hover {
+    background: transparent;
+    color: #ff6b4a;
+    border-color: #ff6b4a;
+}
+
+.outline-btn {
+    border: 2px solid #ff6b4a;
+    color: #fff;
+    padding: 12px 26px;
+    font-weight: 700;
+    margin-left: 12px;
+    border-radius: 2px;
+}
+
+.outline-btn:hover {
+    background: #ff6b4a;
+    color: #fff;
+}
+
+.profile-circle {
+    width: 430px;
+    height: 430px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff6b4a, #ffb86b);
+    padding: 12px;
+    box-shadow: 0 0 60px rgba(255, 107, 74, .35);
+    position: relative;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    background: #102437;
+}
+
+.skills-bar {
+    background: #12263a;
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: #8fa5bb;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.skills-bar span:hover {
+    color: #ff6b4a;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 44px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.about-text {
+    color: #b8c7d9;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.service-item {
+    background: rgba(255,255,255,.04);
+    border-left: 3px solid #ff6b4a;
+    padding: 24px;
+    margin-bottom: 25px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+.service-item i {
+    color: #ff6b4a;
+    font-size: 30px;
+    margin-right: 18px;
+}
+
+.stat h3 {
+    font-size: 34px;
+    font-weight: 900;
+}
+
+.stat p {
+    color: #9eb0c3;
+}
+
+.project-card {
+    height: 100%;
+    background: #12263a;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    border-color: #ff6b4a;
+}
+
+.project-card h4 {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #b8c7d9;
+    line-height: 1.7;
+}
+
+.tags {
+    margin: 18px 0 24px;
+}
+
+.tags span {
+    background: #0d1b2a;
+    color: #dce8f5;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-right: 6px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.contact-section {
+    background: #0b1623;
+}
+
+.line-title {
+    color: #ff6b4a;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.big-text {
+    font-size: 46px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.contact-section p {
+    color: #c7d6e7;
+}
+
+.contact-section i {
+    color: #ff6b4a;
+    margin-right: 10px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #668099;
+    color: #fff;
+    padding: 16px 0;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+form textarea {
+    height: 130px;
+    resize: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #a8b8c9;
+}
+
+footer {
+    background: #12263a;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h5 {
+    font-weight: 900;
+}
+
+footer p {
+    color: #a8b8c9;
+}
+
+footer a {
+    width: 42px;
+    height: 42px;
+    background: #fff;
+    color: #0d1b2a;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 5px;
+    font-size: 20px;
+}
+
+footer a:hover {
+    background: #ff6b4a;
+    color: #fff;
+}
+
+@media (max-width: 991px) {
+    .hero {
+        padding-top: 90px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .profile-circle {
+        width: 300px;
+        height: 300px;
+    }
+
+    .section-title,
+    .big-text {
+        font-size: 34px;
+    }
+
+    .skills-bar {
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .outline-btn {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .small-title {
+        font-size: 28px;
+    }
+
+    .profile-circle {
+        width: 240px;
+        height: 240px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .main-btn,
+    .outline-btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+.nav-shadow {
+    box-shadow: 0 8px 30px rgba(0,0,0,.25);
+}
+
+.project-card,
+.service-item,
+.profile-circle {
+    animation: fadeUp .8s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
